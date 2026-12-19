@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://eleonorabevacquapsicologa.it/sitemap.xml
